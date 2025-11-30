@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicious Recipes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1><i class="fas fa-utensils"></i> Delicious Recipes</h1>
+        <div class="search-container">
+            <input type="text" id="search" placeholder="Search recipes...">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+    </header>
+
+    <!-- Category Filters -->
+    <div class="filters">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="breakfast">Breakfast</button>
+        <button class="filter-btn" data-category="lunch">Lunch</button>
+        <button class="filter-btn" data-category="dinner">Dinner</button>
+        <button class="filter-btn" data-category="dessert">Dessert</button>
+        <button class="filter-btn" data-category="snacks">Snacks</button>
+        <button class="filter-btn" data-category="vegetarian">Vegetarian</button>
+        <button class="filter-btn" data-category="seafood">Seafood</button>
+        <button class="filter-btn" data-category="pasta">Pasta</button>
+        <button class="filter-btn" data-category="soups">Soups</button>
+    </div>
+
+    <!-- Recipe Grid -->
+    <div class="recipe-grid" id="recipes">
+        <!-- Recipe Cards will be loaded here -->
+    </div>
+
+    <!-- Pagination -->
+    <div class="pagination">
+        <button class="pagination-btn" id="prevPage"><i class="fas fa-chevron-left"></i> Previous</button>
+        <div class="page-numbers" id="pageNumbers"></div>
+        <button class="pagination-btn" id="nextPage">Next <i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
